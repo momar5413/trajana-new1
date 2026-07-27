@@ -3,24 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>تراجانا نيو | منتزه ومطعم وحديقة طيور — بصرى الشام</title>
-<meta name="description" content="تراجانا نيو في بصرى الشام: منتزه ومطعم وحديقة طيور، حيث يلتقي التاريخ بالطبيعة. Trajana New — park, restaurant and bird garden in Bosra al-Sham, Syria.">
+<title>تراجانا نيو | منتزه ومطعم وقعدات عربية وصالة VIP — بصرى الشام</title>
+<meta name="description" content="تراجانا نيو في بصرى الشام: منتزه وحديقة طيور وقعدات عربية بنسيج السدو وصالة VIP مكيّفة ومطعم. حيث يلتقي التاريخ بالطبيعة. Trajana New — park, Arabic majlis, VIP hall and restaurant in Bosra al-Sham, Syria.">
 <meta name="theme-color" content="#141210">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:title" content="تراجانا نيو | حيث يلتقي التاريخ بالطبيعة">
-<meta property="og:description" content="منتزه ومطعم وحديقة طيور في بصرى الشام">
+<meta property="og:description" content="منتزه · مطعم · حديقة طيور · قعدات عربية · صالة VIP — بصرى الشام">
 <meta property="og:image" content="images/logo-banner.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="images/logo-banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<!-- ?v=2 : ارفع هذا الرقم كلّما عدّلت style.css أو script.js حتى يرى الزوّار
+     النسخة الجديدة فوراً بدل النسخة المخزّنة في متصفّحهم -->
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
-<!-- ═══════════ مكتبة الأيقونات ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     مكتبة الأيقونات والرسوم / Icon & illustration sprite
+     ══════════════════════════════════════════════ -->
 <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- ── أيقونات واجهة / UI icons ── -->
   <symbol id="i-tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 2.5 6.2 11h3.1L5.5 17h13L14.7 11h3.1z"/><path d="M12 17v4.5"/><path d="M9 21.5h6"/>
   </symbol>
@@ -30,6 +36,13 @@
   <symbol id="i-bird" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="M20 7h2"/><path d="M15.4 12a7.9 7.9 0 0 1-3.4 6.5"/>
   </symbol>
+  <symbol id="i-dallah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.2 9h6.1A3.7 3.7 0 0 1 18 12.7v4.6A3.7 3.7 0 0 1 14.3 21H9.7A3.7 3.7 0 0 1 6 17.3v-4.6A3.7 3.7 0 0 1 8.2 9z"/>
+    <path d="M8.4 9 5 5.3"/><path d="M10 9V6.5h4V9"/><path d="M12 6.5V4"/><path d="M18.2 12.9c1.9.7 1.9 4.5 0 5.2"/>
+  </symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 18.4 5 7l4.2 5L12 4.5l2.8 7.5L19 7l2 11.4z"/><path d="M3.7 21.2h16.6"/>
+  </symbol>
   <symbol id="i-pizza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 2.5 3 20.5c5.9 2 12.1 2 18 0z"/><path d="M6.5 14.5h.01"/><path d="M11 11h.01"/><path d="M12.5 17.5h.01"/>
   </symbol>
@@ -37,7 +50,7 @@
     <circle cx="12" cy="12" r="9"/><path d="M7.5 9.5h9"/><path d="M6.5 14.5h11"/>
   </symbol>
   <symbol id="i-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 9.5c0-3.3 4-6 9-6s9 2.7 9 6z"/><path d="M3 13h18"/><path d="M4 16.5h16a0 0 0 0 1 0 0c0 2.2-1.8 4-4 4H8c-2.2 0-4-1.8-4-4z"/>
+    <path d="M3 9.5c0-3.3 4-6 9-6s9 2.7 9 6z"/><path d="M3 13h18"/><path d="M4 16.5h16c0 2.2-1.8 4-4 4H8c-2.2 0-4-1.8-4-4z"/>
   </symbol>
   <symbol id="i-chicken" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M15.5 3a5.5 5.5 0 0 1 4.3 8.9c-1.4 1.8-3.7 2.2-5.6 1.4l-1.6 1.6"/><path d="M12.6 14.9 6.2 21.3a2.2 2.2 0 0 1-3.1-3.1l6.4-6.4z"/>
@@ -72,9 +85,80 @@
   <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4"/><path d="M12 2.8a14 14 0 0 1 0 18.4 14 14 0 0 1 0-18.4z"/>
   </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+  </symbol>
+
+  <!-- ══ رسوم معالم بصرى / Bosra landmark illustrations ══ -->
+
+  <!-- المسرح الروماني / Roman theatre -->
+  <symbol id="lm-theatre" viewBox="0 0 320 210" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 162a144 144 0 0 1 288 0"/>
+    <path d="M46 162a114 114 0 0 1 228 0"/>
+    <path d="M76 162a84 84 0 0 1 168 0"/>
+    <path d="M106 162a54 54 0 0 1 108 0"/>
+    <path d="M160 108V22"/>
+    <path d="m198 124 46-46"/>
+    <path d="m122 124-46-46"/>
+    <path d="M8 162h304"/>
+    <path d="M26 162v30"/><path d="M294 162v30"/><path d="M26 192h268"/>
+    <path d="M64 192v-13a10 10 0 0 1 20 0v13"/>
+    <path d="M150 192v-13a10 10 0 0 1 20 0v13"/>
+    <path d="M236 192v-13a10 10 0 0 1 20 0v13"/>
+  </symbol>
+
+  <!-- الجامع العمري / Al-Omari Mosque -->
+  <symbol id="lm-mosque" viewBox="0 0 320 210" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 192V54h50v138"/>
+    <path d="M38 54h62"/>
+    <path d="M56 40h26v14H56z"/>
+    <path d="M69 40V26"/>
+    <path d="M52 92h34"/><path d="M52 122h34"/>
+    <path d="M63 82v-9a6 6 0 0 1 12 0v9"/>
+    <path d="M112 192v-80h172v80"/>
+    <path d="M106 112h184"/>
+    <path d="M112 112v-10h20v10"/><path d="M148 112v-10h20v10"/>
+    <path d="M184 112v-10h20v10"/><path d="M220 112v-10h20v10"/>
+    <path d="M256 112v-10h20v10"/>
+    <path d="M134 192v-38a18 18 0 0 1 36 0v38"/>
+    <path d="M214 192v-26a14 14 0 0 1 28 0v26"/>
+    <path d="M20 192h280"/>
+  </symbol>
+
+  <!-- الشارع المستقيم / The colonnaded street -->
+  <symbol id="lm-street" viewBox="0 0 320 210" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118 188v-76"/><path d="M202 188v-76"/>
+    <path d="M118 112a42 42 0 0 1 84 0"/>
+    <path d="M104 100h112"/><path d="M108 86h104"/>
+    <path d="M110 188h20"/><path d="M190 188h20"/>
+    <path d="M40 188v-86"/><path d="M78 188v-86"/>
+    <path d="M32 102h16"/><path d="M70 102h16"/>
+    <path d="M32 188h16"/><path d="M70 188h16"/>
+    <path d="M26 90h66"/>
+    <path d="M242 188v-86"/><path d="M280 188v-86"/>
+    <path d="M234 102h16"/><path d="M272 102h16"/>
+    <path d="M234 188h16"/><path d="M272 188h16"/>
+    <path d="M228 90h66"/>
+    <path d="M10 200h300"/>
+  </symbol>
+
+  <!-- قلعة بصرى / Bosra Citadel -->
+  <symbol id="lm-citadel" viewBox="0 0 320 210" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 190V78h52v112"/>
+    <path d="M38 78h9V64h9v14h9V64h9v14h9V64h9v14"/>
+    <path d="M230 190V70h52v120"/>
+    <path d="M230 70h9V56h9v14h9V56h9v14h9V56h9v14"/>
+    <path d="M90 190v-58h140v58"/>
+    <path d="M90 132h9v-14h9v14h9v-14h9v14h9v-14h9v14h9v-14h9v14h9v-14h9v14h9v-14h9v14h9v-14h9v14h9v-14h9v14"/>
+    <path d="M143 190v-34a17 17 0 0 1 34 0v34"/>
+    <path d="M56 112h16"/><path d="M248 104h16"/>
+    <path d="M20 190h280"/>
+  </symbol>
 </svg>
 
-<!-- ═══════════ الشريط العلوي ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     الشريط العلوي / Navigation
+     ══════════════════════════════════════════════ -->
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a href="#top" class="nav__brand">
@@ -86,12 +170,14 @@
     </a>
 
     <nav class="nav__links" id="navLinks">
-      <a href="#about"      data-en="About">عن المكان</a>
-      <a href="#experience" data-en="Our Venues">أقسامنا</a>
-      <a href="#menu"       data-en="Menu">القائمة</a>
-      <a href="#gallery"    data-en="Gallery">الصور</a>
-      <a href="#heritage"   data-en="Bosra">بصرى</a>
-      <a href="#visit"      data-en="Visit Us">زورونا</a>
+      <a href="#about"    data-en="About">عن المكان</a>
+      <a href="#park"     data-en="The Park">المنتزه</a>
+      <a href="#majlis"   data-en="Arabic Majlis">قعدة عربية</a>
+      <a href="#vip"      data-en="VIP Hall">صالة VIP</a>
+      <a href="#menu"     data-en="Menu">القائمة</a>
+      <a href="#birds"    data-en="Birds">حديقة الطيور</a>
+      <a href="#heritage" data-en="Bosra">بصرى</a>
+      <a href="#visit"    data-en="Visit">زورونا</a>
     </nav>
 
     <button class="nav__lang" id="langBtn" type="button" title="العربية / English">
@@ -99,7 +185,7 @@
       <span id="langLabel">EN</span>
     </button>
 
-    <a href="tel:0987120115" class="nav__cta" data-en="Book a Table">احجز طاولتك</a>
+    <a href="tel:0987120115" class="nav__cta" data-en="Book">احجز</a>
 
     <button class="nav__burger" id="burger" aria-label="القائمة / Menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -107,7 +193,9 @@
   </div>
 </header>
 
-<!-- ═══════════ الواجهة ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     الواجهة / Hero
+     ══════════════════════════════════════════════ -->
 <section class="hero" id="top">
   <div class="hero__bg"></div>
   <div class="hero__veil"></div>
@@ -126,14 +214,14 @@
       </h1>
 
       <p class="hero__tag" data-en="Where History Meets Nature">حيث يلتقي التاريخ بالطبيعة</p>
-      <p class="hero__sub" data-en="A park, a restaurant and a bird garden a stone's throw from Bosra's Roman theatre. Black basalt, green gardens, bright feathers — and food worthy of the setting.">
-        منتزه ومطعم وحديقة طيور على مرمى حجر من مدرّج بصرى الروماني.
-        حجر البازلت الأسود، وخضرة الحدائق، وألوان الطيور — وطعام يليق بالمكان.
+      <p class="hero__sub" data-en="In the city of the Roman theatre: a park that lights up after sunset, private Arabic majlis tents, an air-conditioned VIP hall, a bird garden — and a kitchen that prepares everything fresh.">
+        في مدينة المدرّج الروماني: منتزه يضيء بعد الغروب، وقعدات عربية خاصة،
+        وصالة VIP مكيّفة، وحديقة طيور — ومطبخ يُعدّ كل شيء طازجاً.
       </p>
 
       <div class="hero__btns">
-        <a href="#menu" class="btn btn--gold" data-en="View the Menu">تصفّح القائمة</a>
-        <a href="https://maps.app.goo.gl/kRdAffv2YoGLnXNQ9" target="_blank" rel="noopener noreferrer" class="btn btn--ghost" data-en="Find Us on the Map">موقعنا على الخريطة</a>
+        <a href="#venues" class="btn btn--gold" data-en="Explore Our Venues">تعرّف على أقسامنا</a>
+        <a href="tel:0987120115" class="btn btn--ghost" data-en="Book by Phone">احجز بالهاتف</a>
       </div>
     </div>
   </div>
@@ -141,13 +229,17 @@
   <div class="hero__strip">
     <span><svg class="ic"><use href="#i-tree"></use></svg> <span data-en="Park">منتزه</span></span><b>·</b>
     <span><svg class="ic"><use href="#i-dining"></use></svg> <span data-en="Restaurant">مطعم</span></span><b>·</b>
-    <span><svg class="ic"><use href="#i-bird"></use></svg> <span data-en="Bird Garden">حديقة طيور</span></span>
+    <span><svg class="ic"><use href="#i-bird"></use></svg> <span data-en="Bird Garden">حديقة طيور</span></span><b>·</b>
+    <span><svg class="ic"><use href="#i-dallah"></use></svg> <span data-en="Arabic Majlis">قعدة عربية</span></span><b>·</b>
+    <span><svg class="ic"><use href="#i-crown"></use></svg> <span data-en="VIP Hall">صالة VIP</span></span>
   </div>
 
   <a href="#about" class="hero__scroll" aria-label="تابع للأسفل / Scroll down"><span></span></a>
 </section>
 
-<!-- ═══════════ عن المكان ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     عن المكان / About
+     ══════════════════════════════════════════════ -->
 <section class="section section--sand" id="about">
   <div class="wrap grid-2">
     <div class="reveal">
@@ -158,12 +250,12 @@
         <p class="lead">
           في مدينةٍ نحتها البازلت الأسود وحفظها الزمن، وُلد <b>تراجانا نيو</b> — اسمٌ يستعير
           من الإمبراطور <b>تراجان</b> الذي رفع بصرى عاصمةً للولاية العربية، ويضيف إليه
-          روح اليوم: مساحة خضراء تتنفّس، ومطبخ يُعدّ كل طبق طازجاً، وحديقة طيور تملأ المكان لوناً وصوتاً.
+          روح اليوم: مساحة خضراء تتنفّس، ومطبخ يُعدّ كل طبق طازجاً، وقعدات عربية على أصلها.
         </p>
         <p class="lead">
-          صمّمنا المكان ليكون امتداداً لطراز المدينة: أقواسٌ وأعمدة، حجرٌ داكن يقابله ذهبُ الضوء،
-          وممرّات تفضي إلى جلسات عائلية بين الشجر. تجربة واحدة تجمع الفطور الهادئ،
-          والغداء العائلي، وسهرة القهوة تحت النجوم.
+          صمّمنا المكان ليكون امتداداً لطراز المدينة: حجرٌ داكن يقابله ذهبُ الضوء، وممرّات
+          تفضي إلى جلسات عائلية بين الشجر. مكانٌ واحد يجمع فطور الصباح، والغداء العائلي،
+          وسهرة القهوة تحت النجوم.
         </p>
       </div>
 
@@ -172,17 +264,17 @@
           In a city cut from black basalt and kept by time, <b>Trajana New</b> was born — a name
           borrowed from the emperor <b>Trajan</b>, who raised Bosra to be the capital of the Roman
           province of Arabia, and given a present-day spirit: green space that breathes, a kitchen
-          that prepares every dish fresh, and a bird garden that fills the place with colour and song.
+          that prepares every dish fresh, and Arabic majlis tents done properly.
         </p>
         <p class="lead">
-          The setting echoes the city itself: arches and columns, dark stone answered by golden light,
-          and pathways that open onto family seating among the trees. One place for a quiet breakfast,
-          a family lunch, and coffee under the stars.
+          The setting echoes the city itself: dark stone answered by golden light, and pathways
+          that open onto family seating among the trees. One place for morning breakfast, a family
+          lunch, and coffee under the stars.
         </p>
       </div>
 
       <div class="stats">
-        <div class="stat"><b data-en="3">٣</b><span data-en="venues in one place">أقسام في مكان واحد</span></div>
+        <div class="stat"><b data-en="5">٥</b><span data-en="venues in one place">أقسام في مكان واحد</span></div>
         <div class="stat"><b data-en="150+">+١٥٠</b><span data-en="items on the menu">صنف في القائمة</span></div>
         <div class="stat"><b data-en="Daily">يومياً</b><span data-en="open all week">مفتوح طوال الأسبوع</span></div>
       </div>
@@ -190,7 +282,7 @@
 
     <div class="about__frame reveal">
       <div class="arch-img">
-        <img src="images/peacock.jpg" alt="طاووس في حديقة الطيور بتراجانا نيو / A peacock in the Trajana New bird garden" loading="lazy">
+        <img src="images/majlis/majlis-dallah.jpg" alt="دلال قهوة عربية نحاسية داخل قعدة بنسيج السدو / Brass Arabic coffee dallahs inside a sadu-woven majlis" loading="lazy">
       </div>
       <div class="about__badge">
         <span class="lat">BOSRA</span>
@@ -200,38 +292,243 @@
   </div>
 </section>
 
-<!-- ═══════════ الأقسام الثلاثة ═══════════ -->
-<section class="section section--stone" id="experience">
+<!-- ══════════════════════════════════════════════
+     أقسامنا — نظرة عامة / Venues overview
+     ══════════════════════════════════════════════ -->
+<section class="section section--stone" id="venues">
   <div class="wrap">
     <header class="sec-head reveal">
       <p class="kicker kicker--light" data-en="The Trajana Experience">تجربة تراجانا</p>
-      <h2 class="h2 h2--light" data-en="Three Worlds Under One Sky">ثلاثة عوالم تحت سماء واحدة</h2>
+      <h2 class="h2 h2--light" data-en="Five Worlds Under One Sky">خمسة عوالم تحت سماء واحدة</h2>
       <span class="ornament"><i></i>◆<i></i></span>
     </header>
 
     <div class="pillars">
-      <article class="pillar reveal">
+      <a class="pillar reveal" href="#park">
         <div class="pillar__icon"><svg><use href="#i-tree"></use></svg></div>
         <h3 data-en="The Park">المنتزه</h3>
-        <p data-en="Green lawns, shaded walkways and water fountains, with family seating and a dedicated children's corner — a place for slow walks and photographs that last.">مساحات خضراء وممرّات ظليلة ونوافير ماء، مع جلسات عائلية وركن مخصّص للأطفال — مكانٌ للمشي البطيء وللصور التي تبقى.</p>
-      </article>
+        <p data-en="Green lawns, stone fountains, lit pathways and a children's corner.">مساحات خضراء ونوافير حجرية وممرّات مضاءة وركن للأطفال.</p>
+        <span class="pillar__go"><span data-en="See more">شاهد المزيد</span><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </a>
 
-      <article class="pillar reveal">
+      <a class="pillar reveal" href="#majlis">
+        <div class="pillar__icon"><svg><use href="#i-dallah"></use></svg></div>
+        <h3 data-en="Arabic Majlis">القعدة العربية</h3>
+        <p data-en="Private tents in red sadu weave, floor seating and Arabic coffee.">خيام خاصة بنسيج السدو الأحمر ومقاعد أرضية وقهوة عربية.</p>
+        <span class="pillar__go"><span data-en="See more">شاهد المزيد</span><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </a>
+
+      <a class="pillar reveal" href="#vip">
+        <div class="pillar__icon"><svg><use href="#i-crown"></use></svg></div>
+        <h3 data-en="VIP Hall">صالة VIP</h3>
+        <p data-en="An enclosed glass hall, heated and cooled, for occasions and banquets.">صالة زجاجية مغلقة مكيّفة ومدفّأة، للمناسبات والعزائم.</p>
+        <span class="pillar__go"><span data-en="See more">شاهد المزيد</span><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </a>
+
+      <a class="pillar reveal" href="#menu">
         <div class="pillar__icon"><svg><use href="#i-dining"></use></svg></div>
         <h3 data-en="The Restaurant">المطعم</h3>
-        <p data-en="Fresh pizza from the oven, traditional manakish, and burgers cooked to order — alongside specialty coffee and Western desserts.">بيتزا طازجة من الفرن، مناقيش على الطريقة التقليدية، وبرجر يُحضّر لحظة الطلب — إلى جانب قهوة مختصّة وحلويات غربية.</p>
-      </article>
+        <p data-en="Fresh pizza, traditional manakish, burgers, specialty coffee and desserts.">بيتزا طازجة ومناقيش تقليدية وبرجر وقهوة مختصّة وحلويات.</p>
+        <span class="pillar__go"><span data-en="See more">شاهد المزيد</span><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </a>
 
-      <article class="pillar reveal">
+      <a class="pillar reveal" href="#birds">
         <div class="pillar__icon"><svg><use href="#i-bird"></use></svg></div>
         <h3 data-en="The Bird Garden">حديقة الطيور</h3>
-        <p data-en="Macaws, peacocks, flamingos and other rare species in a purpose-built habitat — an enjoyable, educational walk for grown-ups as much as for children.">ببغاوات المكاو، والطاووس، والفلامنغو، وأنواع نادرة أخرى في بيئة مهيّأة — جولة تعليمية ممتعة للكبار قبل الصغار.</p>
-      </article>
+        <p data-en="Macaws, peacocks and flamingos in a purpose-built habitat.">ببغاوات المكاو والطاووس والفلامنغو في بيئة مهيّأة.</p>
+        <span class="pillar__go"><span data-en="See more">شاهد المزيد</span><svg class="ic"><use href="#i-arrow"></use></svg></span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ القائمة ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     المنتزه / The Park
+     ══════════════════════════════════════════════ -->
+<section class="section section--sand" id="park">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker" data-en="Our Venues · The Park">أقسامنا · المنتزه</p>
+      <h2 class="h2" data-en="A Park That Lights Up After Sunset">منتزه يضيء حين تغيب الشمس</h2>
+      <span class="ornament"><i></i>◆<i></i></span>
+    </header>
+
+    <div class="venue reveal">
+      <figure class="venue__hero">
+        <img src="images/park/park-walk.jpg" alt="الممشى الرئيسي في منتزه تراجانا نيو ليلاً بنخيل مضاء / The main walkway at night with lit palms" loading="lazy">
+        <figcaption data-en="The main walkway after sunset">الممشى الرئيسي بعد الغروب</figcaption>
+      </figure>
+
+      <div class="venue__body">
+        <p class="lead" data-en="Green lawns, stone pathways, carved fountains, and palm trunks wrapped in light until midnight. The park is the heart of Trajana New — walk it, photograph it, and sit wherever you like.">
+          مساحات خضراء ومسارات حجرية ونوافير محفورة، ونخيل تلفّه الأضواء حتى منتصف الليل.
+          المنتزه هو قلب تراجانا نيو — تمشي فيه، وتصوّر، وتجلس حيث يعجبك.
+        </p>
+        <p class="lead" data-en="The children's corner has swings and safe play equipment, and the flower-decked swings have become the favourite spot for family photographs.">
+          ركن الأطفال فيه مراجيح وألعاب آمنة، والمراجيح المزيّنة بالورد صارت المكان
+          المفضّل للصور العائلية.
+        </p>
+
+        <ul class="feats">
+          <li data-en="Lit pathways">مسارات مضاءة</li>
+          <li data-en="Stone fountains">نوافير حجرية</li>
+          <li data-en="Children's corner">ركن أطفال</li>
+          <li data-en="Photo swings">مراجيح للصور</li>
+          <li data-en="Seating among the trees">جلسات بين الشجر</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shots">
+      <figure class="shot reveal">
+        <img src="images/park/park-swing.jpg" alt="مرجوحة مزيّنة بالورد وإضاءة زرقاء على جذع نخلة / A swing decked with flowers beside a lit palm" loading="lazy">
+        <figcaption data-en="The Flower Swing">مرجوحة الورد</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/park/park-swings.jpg" alt="مراجيح مزيّنة بالورد ونخيل ملفوف بالأضواء / Flower-decked swings and light-wrapped palms" loading="lazy">
+        <figcaption data-en="Evening Swings">مراجيح المساء</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/park/park-play.jpg" alt="ركن ألعاب الأطفال بين الأشجار / The children's play corner among the trees" loading="lazy">
+        <figcaption data-en="The Children's Corner">ركن الأطفال</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/park/park-pool.jpg" alt="نافورة حجرية وسط بركة ماء مضاءة / A stone fountain in a lit pool" loading="lazy">
+        <figcaption data-en="The Pool Fountain">نافورة البركة</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/park/park-fountain.jpg" alt="نافورة حجرية منحوتة بزخارف تحت مظلّة المنتزه / A carved stone fountain under the park canopy" loading="lazy">
+        <figcaption data-en="A Carved Stone Fountain">نافورة منحوتة</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/park/park-lights.jpg" alt="جذوع نخيل ملفوفة بأضواء ملوّنة وأحواض ورد / Palm trunks wrapped in coloured light beside flower beds" loading="lazy">
+        <figcaption data-en="Palms in Light">نخيل الأضواء</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     القعدة العربية / The Arabic Majlis
+     ══════════════════════════════════════════════ -->
+<section class="section section--sadu" id="majlis">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker kicker--light" data-en="Our Venues · The Arabic Majlis">أقسامنا · القعدة العربية</p>
+      <h2 class="h2 h2--light" data-en="An Arabic Majlis, Done Properly">قعدة عربية… على أصلها</h2>
+      <span class="ornament"><i></i>◆<i></i></span>
+    </header>
+
+    <div class="venue venue--flip reveal">
+      <figure class="venue__hero">
+        <img src="images/majlis/majlis-inside.jpg" alt="داخل قعدة عربية بجدران سدو حمراء ودلّتَي قهوة نحاسيتين / Inside an Arabic majlis with red sadu walls and two brass dallahs" loading="lazy">
+        <figcaption data-en="Inside the majlis">داخل القعدة</figcaption>
+      </figure>
+
+      <div class="venue__body">
+        <p class="lead lead--light" data-en="Tents dressed in red sadu weave, floor seating, and brass dallahs pouring Arabic coffee into small cups. Each majlis stands on its own, with its own curtain and air conditioning — complete privacy for your family or your guests.">
+          خيامٌ مفروشة بنسيج السدو الأحمر، ومقاعد أرضية، ودلال نحاسية تُصبّ منها القهوة
+          العربية في فناجين صغيرة. كل قعدة مستقلّة بستارتها ومكيّفها — خصوصية كاملة
+          لعائلتك أو لضيوفك.
+        </p>
+        <p class="lead lead--light" data-en="Ideal for family gatherings, for receiving guests, and for long winter evenings.">
+          مناسبة للعزائم العائلية، ولاستقبال الضيوف، ولليالي الشتاء الطويلة.
+        </p>
+
+        <ul class="feats feats--light">
+          <li data-en="Private tents">خيام مستقلّة</li>
+          <li data-en="Sadu weave">نسيج السدو</li>
+          <li data-en="Floor seating">مقاعد أرضية</li>
+          <li data-en="Coffee from the dallah">قهوة بالدلّة</li>
+          <li data-en="Air conditioning">تكييف</li>
+          <li data-en="Privacy curtains">ستائر للخصوصية</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shots shots--two">
+      <figure class="shot reveal">
+        <img src="images/majlis/majlis-dallah.jpg" alt="دلال قهوة عربية نحاسية على طاولة نحاسية منقوشة / Brass Arabic coffee dallahs on an engraved brass table" loading="lazy">
+        <figcaption data-en="Arabic Coffee Dallahs">دلال القهوة العربية</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/majlis/majlis-row.jpg" alt="صفّ القعدات العربية على ممشى حجري ونافورة مضاءة / A row of majlis tents along a stone walkway with a lit fountain" loading="lazy">
+        <figcaption data-en="The Row of Majlis Tents">صفّ القعدات</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/majlis/majlis-garden.jpg" alt="ورود ملوّنة أمام قعدات السدو الحمراء / Coloured flowers in front of the red sadu tents" loading="lazy">
+        <figcaption data-en="The Majlis from the Garden">القعدات من الحديقة</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/majlis/majlis-walk.jpg" alt="ممشى مسقوف بأضواء ملوّنة إلى جانب القعدات / A covered walkway with festoon lights beside the majlis tents" loading="lazy">
+        <figcaption data-en="The Majlis Walkway">ممشى القعدات</figcaption>
+      </figure>
+    </div>
+
+    <div class="cta-band cta-band--sadu reveal">
+      <div>
+        <h3 data-en="Reserve a Majlis for Your Evening">احجز قعدةً لسهرتك</h3>
+        <p data-en="The majlis tents are booked individually — call us and we'll keep one ready with the coffee poured.">
+          القعدات تُحجز إفرادياً — اتصل بنا ونجهّز لك واحدة والقهوة مصبوبة.
+        </p>
+      </div>
+      <a href="tel:0987120116" class="btn btn--gold" data-en="Call to Book">اتصل للحجز</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     صالة VIP / The VIP Hall
+     ══════════════════════════════════════════════ -->
+<section class="section section--basalt" id="vip">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="kicker kicker--light" data-en="Our Venues · The VIP Hall">أقسامنا · صالة VIP</p>
+      <h2 class="h2 h2--light" data-en="Glass, Climate Control and a View">زجاج ومكيّف وإطلالة</h2>
+      <span class="ornament"><i></i>◆<i></i></span>
+    </header>
+
+    <div class="venue reveal">
+      <figure class="venue__hero">
+        <img src="images/vip/vip-night.jpg" alt="صالة VIP الزجاجية ليلاً بإضاءة ذهبية على محيطها / The glass VIP hall at night rimmed with golden light" loading="lazy">
+        <figcaption data-en="The hall at night">الصالة ليلاً</figcaption>
+      </figure>
+
+      <div class="venue__body">
+        <p class="lead lead--light" data-en="An enclosed hall with glass walls looking out over the whole park, air-conditioned in summer and heated in winter, with dressed tables and dedicated service. Reserved for occasions, banquets and meetings.">
+          صالة مغلقة بجدران زجاجية تطلّ على المنتزه كلّه، مكيّفة صيفاً ومدفّأة شتاءً،
+          بطاولات مفروشة وخدمة خاصة. مخصّصة للمناسبات والعزائم والاجتماعات.
+        </p>
+        <p class="lead lead--light" data-en="We arrange the hall to your guest count and plan the menu with you before the date.">
+          نرتّب الصالة حسب عدد ضيوفكم، ونجهّز القائمة معكم قبل الموعد.
+        </p>
+
+        <ul class="feats feats--light">
+          <li data-en="Panoramic glass">زجاج بانورامي</li>
+          <li data-en="Heating &amp; cooling">تكييف وتدفئة</li>
+          <li data-en="Dressed tables">طاولات مفروشة</li>
+          <li data-en="Dedicated service">خدمة خاصة</li>
+          <li data-en="Bookable in full">تُحجز كاملة</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="shots shots--two">
+      <figure class="shot reveal">
+        <img src="images/vip/vip-hall.jpg" alt="طاولات الصالة مفروشة بين نباتات وورود / The hall's tables dressed among plants and flowers" loading="lazy">
+        <figcaption data-en="Set for a Reception">مهيّأة للاستقبال</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="images/vip/vip-view.jpg" alt="إطلالة من داخل الصالة على المنتزه عبر الجدار الزجاجي / The view from inside the hall out over the park" loading="lazy">
+        <figcaption data-en="Overlooking the Park">إطلالة على المنتزه</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════
+     القائمة / The Menu
+     ══════════════════════════════════════════════ -->
 <section class="section section--sand" id="menu">
   <div class="wrap">
     <header class="sec-head reveal">
@@ -261,28 +558,28 @@
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-pizza"></use></svg></span> <span data-en="Pizza">بيتزا</span></h3>
           <ul class="items">
-            <li data-en="Margherita">مارغريتا</li>
-            <li data-en="Vegetable">خضار</li>
-            <li data-en="Four Cheese">مكس أجبان</li>
-            <li data-en="Pepperoni">بيبروني</li>
-            <li data-en="BBQ">باربكيو</li>
-            <li data-en="Alfredo">ألفريدو</li>
-            <li data-en="Zinger">زنجر</li>
-            <li data-en="Mexican">مكسيكي</li>
-            <li data-en="Cheese-Stuffed Crust">بيتزا أطراف جبنة</li>
+            <li class="m-item" data-img="images/menu/margherita.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Margherita">مارغريتا</span></li>
+            <li class="m-item" data-img="images/menu/vegetable.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Vegetable">خضار</span></li>
+            <li class="m-item" data-img="images/menu/four-cheese.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Four Cheese">مكس أجبان</span></li>
+            <li class="m-item" data-img="images/menu/pepperoni.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Pepperoni">بيبروني</span></li>
+            <li class="m-item" data-img="images/menu/bbq.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="BBQ">باربكيو</span></li>
+            <li class="m-item" data-img="images/menu/alfredo.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Alfredo">ألفريدو</span></li>
+            <li class="m-item" data-img="images/menu/zinger.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Zinger">زنجر</span></li>
+            <li class="m-item" data-img="images/menu/mexican.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Mexican">مكسيكي</span></li>
+            <li class="m-item" data-img="images/menu/cheese-stuffed-crust.jpg"><span class="m-thumb"><svg><use href="#i-pizza"></use></svg></span><span class="m-name" data-en="Cheese-Stuffed Crust">بيتزا أطراف جبنة</span></li>
           </ul>
         </div>
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-bread"></use></svg></span> <span data-en="Manakish">المناقيش</span></h3>
           <ul class="items">
-            <li data-en="Zaatar">زعتر</li>
-            <li data-en="Zaatar &amp; Cheese">زعتر وجبنة</li>
-            <li data-en="White Cheese">جبنة بيضاء</li>
-            <li data-en="Muhammara">محمرة</li>
-            <li data-en="Muhammara &amp; Cheese">محمرة وجبنة</li>
-            <li data-en="Cheese Mix">مكس أجبان</li>
-            <li data-en="Crispy Meat">مجرمشة لحمة</li>
-            <li data-en="Meat Sfiha">صفيحة لحمة</li>
+            <li class="m-item" data-img="images/menu/zaatar.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Zaatar">زعتر</span></li>
+            <li class="m-item" data-img="images/menu/zaatar-and-cheese.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Zaatar &amp; Cheese">زعتر وجبنة</span></li>
+            <li class="m-item" data-img="images/menu/white-cheese.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="White Cheese">جبنة بيضاء</span></li>
+            <li class="m-item" data-img="images/menu/muhammara.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Muhammara">محمرة</span></li>
+            <li class="m-item" data-img="images/menu/muhammara-and-cheese.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Muhammara &amp; Cheese">محمرة وجبنة</span></li>
+            <li class="m-item" data-img="images/menu/cheese-mix.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Cheese Mix">مكس أجبان</span></li>
+            <li class="m-item" data-img="images/menu/crispy-meat.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Crispy Meat">مجرمشة لحمة</span></li>
+            <li class="m-item" data-img="images/menu/meat-sfiha.jpg"><span class="m-thumb"><svg><use href="#i-bread"></use></svg></span><span class="m-name" data-en="Meat Sfiha">صفيحة لحمة</span></li>
           </ul>
         </div>
       </div>
@@ -292,26 +589,26 @@
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-burger"></use></svg></span> <span data-en="Beef Burgers">برجر لحم</span></h3>
           <ul class="items">
-            <li data-en="Beef Burger">برجر لحم</li>
-            <li data-en="American Burger">برجر أمريكان</li>
-            <li data-en="Mushroom Burger">برجر مشروم</li>
-            <li data-en="Smoked Burger">برجر سموكد</li>
-            <li data-en="Spicy Burger">برجر سبايسي</li>
-            <li data-en="Deroots Burger">برجر ديروتس</li>
-            <li data-en="Kids Burger">كيدز برجر</li>
+            <li class="m-item" data-img="images/menu/beef-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="Beef Burger">برجر لحم</span></li>
+            <li class="m-item" data-img="images/menu/american-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="American Burger">برجر أمريكان</span></li>
+            <li class="m-item" data-img="images/menu/mushroom-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="Mushroom Burger">برجر مشروم</span></li>
+            <li class="m-item" data-img="images/menu/smoked-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="Smoked Burger">برجر سموكد</span></li>
+            <li class="m-item" data-img="images/menu/spicy-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="Spicy Burger">برجر سبايسي</span></li>
+            <li class="m-item" data-img="images/menu/deroots-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="Deroots Burger">برجر ديروتس</span></li>
+            <li class="m-item" data-img="images/menu/kids-burger.jpg"><span class="m-thumb"><svg><use href="#i-burger"></use></svg></span><span class="m-name" data-en="Kids Burger">كيدز برجر</span></li>
           </ul>
         </div>
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-chicken"></use></svg></span> <span data-en="Chicken Burgers &amp; Sandwiches">برجر دجاج وسندويش</span></h3>
           <ul class="items">
-            <li data-en="Chicken Burger">برجر دجاج</li>
-            <li data-en="Dynamite Burger">برجر داينمت</li>
-            <li data-en="Deroots Burger">برجر ديروتس</li>
-            <li data-en="Kids Burger">كيدز برجر</li>
-            <li data-en="Kids Meal">وجبة أطفال</li>
-            <li data-en="Fries Sandwich">سندويش بطاطا</li>
-            <li data-en="Chicken Sandwich">سندويش دجاج</li>
-            <li data-en="Beef Sandwich">سندويش لحم</li>
+            <li class="m-item" data-img="images/menu/chicken-burger.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Chicken Burger">برجر دجاج</span></li>
+            <li class="m-item" data-img="images/menu/dynamite-burger.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Dynamite Burger">برجر داينمت</span></li>
+            <li class="m-item" data-img="images/menu/deroots-burger.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Deroots Burger">برجر ديروتس</span></li>
+            <li class="m-item" data-img="images/menu/kids-burger.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Kids Burger">كيدز برجر</span></li>
+            <li class="m-item" data-img="images/menu/kids-meal.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Kids Meal">وجبة أطفال</span></li>
+            <li class="m-item" data-img="images/menu/fries-sandwich.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Fries Sandwich">سندويش بطاطا</span></li>
+            <li class="m-item" data-img="images/menu/chicken-sandwich.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Chicken Sandwich">سندويش دجاج</span></li>
+            <li class="m-item" data-img="images/menu/beef-sandwich.jpg"><span class="m-thumb"><svg><use href="#i-chicken"></use></svg></span><span class="m-name" data-en="Beef Sandwich">سندويش لحم</span></li>
           </ul>
         </div>
       </div>
@@ -321,31 +618,31 @@
         <div class="menu-card menu-card--wide">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-juice"></use></svg></span> <span data-en="Fresh Fruit Juices">مقادير الفاكهة الطازجة</span></h3>
           <ul class="items items--3">
-            <li data-en="Strawberry">فريز</li>
-            <li data-en="Berry">توت</li>
-            <li data-en="Berry &amp; Strawberry">توت وفريز</li>
-            <li data-en="Polo">بولو</li>
-            <li data-en="Lemonade">ليمون</li>
-            <li data-en="Watermelon Polo">بولو بطيخ</li>
-            <li data-en="Orange">برتقال</li>
-            <li data-en="Kiwi">كيوي</li>
-            <li data-en="Pineapple">أناناس</li>
-            <li data-en="Mango">مانجو</li>
-            <li data-en="Mixed Fruit Juice">عصير فواكه مشكل</li>
-            <li data-en="Pineapple &amp; Orange">أناناس وبرتقال</li>
-            <li data-en="Carrot">جزر</li>
-            <li data-en="Apple">تفاح</li>
-            <li data-en="Orange Smoothie">سموذي برتقال</li>
-            <li data-en="Lemon Smoothie">سموذي ليمون</li>
-            <li data-en="Melon Smoothie">سموذي بطيخ أصفر</li>
-            <li data-en="Watermelon Smoothie">سموذي بطيخ أحمر</li>
-            <li data-en="Coconut Smoothie">سموذي كوكونات</li>
-            <li data-en="Peach">دراق</li>
-            <li data-en="Watermelon">بطيخ</li>
-            <li data-en="Strawberry Polo">بولو فريز</li>
-            <li data-en="Orange &amp; Lemon">برتقال وليمون</li>
-            <li data-en="Kiwi &amp; Pineapple">كيوي وأناناس</li>
-            <li data-en="Kiwi Polo">بولو كيوي</li>
+            <li class="m-item" data-img="images/menu/strawberry.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Strawberry">فريز</span></li>
+            <li class="m-item" data-img="images/menu/berry.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Berry">توت</span></li>
+            <li class="m-item" data-img="images/menu/berry-and-strawberry.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Berry &amp; Strawberry">توت وفريز</span></li>
+            <li class="m-item" data-img="images/menu/polo.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Polo">بولو</span></li>
+            <li class="m-item" data-img="images/menu/lemonade.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Lemonade">ليمون</span></li>
+            <li class="m-item" data-img="images/menu/watermelon-polo.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Watermelon Polo">بولو بطيخ</span></li>
+            <li class="m-item" data-img="images/menu/orange.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Orange">برتقال</span></li>
+            <li class="m-item" data-img="images/menu/kiwi.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Kiwi">كيوي</span></li>
+            <li class="m-item" data-img="images/menu/pineapple.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Pineapple">أناناس</span></li>
+            <li class="m-item" data-img="images/menu/mango.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Mango">مانجو</span></li>
+            <li class="m-item" data-img="images/menu/mixed-fruit-juice.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Mixed Fruit Juice">عصير فواكه مشكل</span></li>
+            <li class="m-item" data-img="images/menu/pineapple-and-orange.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Pineapple &amp; Orange">أناناس وبرتقال</span></li>
+            <li class="m-item" data-img="images/menu/carrot.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Carrot">جزر</span></li>
+            <li class="m-item" data-img="images/menu/apple.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Apple">تفاح</span></li>
+            <li class="m-item" data-img="images/menu/orange-smoothie.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Orange Smoothie">سموذي برتقال</span></li>
+            <li class="m-item" data-img="images/menu/lemon-smoothie.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Lemon Smoothie">سموذي ليمون</span></li>
+            <li class="m-item" data-img="images/menu/melon-smoothie.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Melon Smoothie">سموذي بطيخ أصفر</span></li>
+            <li class="m-item" data-img="images/menu/watermelon-smoothie.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Watermelon Smoothie">سموذي بطيخ أحمر</span></li>
+            <li class="m-item" data-img="images/menu/coconut-smoothie.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Coconut Smoothie">سموذي كوكونات</span></li>
+            <li class="m-item" data-img="images/menu/peach.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Peach">دراق</span></li>
+            <li class="m-item" data-img="images/menu/watermelon.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Watermelon">بطيخ</span></li>
+            <li class="m-item" data-img="images/menu/strawberry-polo.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Strawberry Polo">بولو فريز</span></li>
+            <li class="m-item" data-img="images/menu/orange-and-lemon.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Orange &amp; Lemon">برتقال وليمون</span></li>
+            <li class="m-item" data-img="images/menu/kiwi-and-pineapple.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Kiwi &amp; Pineapple">كيوي وأناناس</span></li>
+            <li class="m-item" data-img="images/menu/kiwi-polo.jpg"><span class="m-thumb"><svg><use href="#i-juice"></use></svg></span><span class="m-name" data-en="Kiwi Polo">بولو كيوي</span></li>
           </ul>
         </div>
       </div>
@@ -355,36 +652,36 @@
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-salad"></use></svg></span> <span data-en="Fruit Salads">سلطات الفواكه</span></h3>
           <ul class="items">
-            <li data-en="Nutella Fruit Salad">سلطة فواكه نوتيلا</li>
-            <li data-en="Crunchy Fruit Salad">سلطة فواكه كرانشي</li>
-            <li data-en="Tropical Fruit Salad">سلطة فواكه استوائي</li>
-            <li data-en="Arabic Cream &amp; Mix Fruit Salad">سلطة فواكه قشطة عربية ومكس</li>
-            <li data-en="Emperor Banana &amp; Milk">إمبراطور موز وحليب</li>
-            <li data-en="Emperor Strawberry &amp; Milk">إمبراطور فريز وحليب</li>
-            <li data-en="Emperor Chocolate">إمبراطور شوكولا</li>
-            <li data-en="Emperor Fruit">إمبراطور فواكه</li>
-            <li data-en="Layers">طبقات</li>
+            <li class="m-item" data-img="images/menu/nutella-fruit-salad.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Nutella Fruit Salad">سلطة فواكه نوتيلا</span></li>
+            <li class="m-item" data-img="images/menu/crunchy-fruit-salad.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Crunchy Fruit Salad">سلطة فواكه كرانشي</span></li>
+            <li class="m-item" data-img="images/menu/tropical-fruit-salad.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Tropical Fruit Salad">سلطة فواكه استوائي</span></li>
+            <li class="m-item" data-img="images/menu/arabic-cream-and-mix-fruit-salad.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Arabic Cream &amp; Mix Fruit Salad">سلطة فواكه قشطة عربية ومكس</span></li>
+            <li class="m-item" data-img="images/menu/emperor-banana-and-milk.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Emperor Banana &amp; Milk">إمبراطور موز وحليب</span></li>
+            <li class="m-item" data-img="images/menu/emperor-strawberry-and-milk.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Emperor Strawberry &amp; Milk">إمبراطور فريز وحليب</span></li>
+            <li class="m-item" data-img="images/menu/emperor-chocolate.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Emperor Chocolate">إمبراطور شوكولا</span></li>
+            <li class="m-item" data-img="images/menu/emperor-fruit.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Emperor Fruit">إمبراطور فواكه</span></li>
+            <li class="m-item" data-img="images/menu/layers.jpg"><span class="m-thumb"><svg><use href="#i-salad"></use></svg></span><span class="m-name" data-en="Layers">طبقات</span></li>
           </ul>
         </div>
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-cocktail"></use></svg></span> <span data-en="Cocktails &amp; Milkshakes">الكوكتيل والميلك شيك</span></h3>
           <ul class="items">
-            <li data-en="Strawberry, Banana &amp; Milk">فريز وموز وحليب</li>
-            <li data-en="Strawberry, Banana &amp; Nestlé">فريز وموز ونستلة</li>
-            <li data-en="Banana &amp; Chocolate">موز وشوكولا</li>
-            <li data-en="Mango &amp; Milk">مانجو وحليب</li>
-            <li data-en="Peach &amp; Milk">دراق وحليب</li>
-            <li data-en="Avocado">أفوكادو</li>
-            <li data-en="Banana &amp; Honey">موز وعسل</li>
-            <li data-en="Strawberry Milkshake">ميلك شيك فريز</li>
-            <li data-en="Vanilla Milkshake">ميلك شيك حليب</li>
-            <li data-en="Chocolate Milkshake">ميلك شيك شوكولا</li>
-            <li data-en="Oreo Milkshake">ميلك شيك أوريو</li>
-            <li data-en="Lotus Milkshake">ميلك شيك لوتس</li>
-            <li data-en="Mango Milkshake">ميلك شيك مانجو</li>
-            <li data-en="Snickers Milkshake">ميلك شيك سنيكرز</li>
-            <li data-en="Piña Colada">بينا كولادا</li>
-            <li data-en="Blue Piña Colada">بلو بينا كولادا</li>
+            <li class="m-item" data-img="images/menu/strawberry-banana-and-milk.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Strawberry, Banana &amp; Milk">فريز وموز وحليب</span></li>
+            <li class="m-item" data-img="images/menu/strawberry-banana-and-nestle.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Strawberry, Banana &amp; Nestlé">فريز وموز ونستلة</span></li>
+            <li class="m-item" data-img="images/menu/banana-and-chocolate.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Banana &amp; Chocolate">موز وشوكولا</span></li>
+            <li class="m-item" data-img="images/menu/mango-and-milk.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Mango &amp; Milk">مانجو وحليب</span></li>
+            <li class="m-item" data-img="images/menu/peach-and-milk.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Peach &amp; Milk">دراق وحليب</span></li>
+            <li class="m-item" data-img="images/menu/avocado.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Avocado">أفوكادو</span></li>
+            <li class="m-item" data-img="images/menu/banana-and-honey.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Banana &amp; Honey">موز وعسل</span></li>
+            <li class="m-item" data-img="images/menu/strawberry-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Strawberry Milkshake">ميلك شيك فريز</span></li>
+            <li class="m-item" data-img="images/menu/vanilla-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Vanilla Milkshake">ميلك شيك حليب</span></li>
+            <li class="m-item" data-img="images/menu/chocolate-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Chocolate Milkshake">ميلك شيك شوكولا</span></li>
+            <li class="m-item" data-img="images/menu/oreo-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Oreo Milkshake">ميلك شيك أوريو</span></li>
+            <li class="m-item" data-img="images/menu/lotus-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Lotus Milkshake">ميلك شيك لوتس</span></li>
+            <li class="m-item" data-img="images/menu/mango-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Mango Milkshake">ميلك شيك مانجو</span></li>
+            <li class="m-item" data-img="images/menu/snickers-milkshake.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Snickers Milkshake">ميلك شيك سنيكرز</span></li>
+            <li class="m-item" data-img="images/menu/pina-colada.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Piña Colada">بينا كولادا</span></li>
+            <li class="m-item" data-img="images/menu/blue-pina-colada.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Blue Piña Colada">بلو بينا كولادا</span></li>
           </ul>
         </div>
       </div>
@@ -394,50 +691,50 @@
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-coffee"></use></svg></span> <span data-en="Hot Drinks">المشروبات الساخنة</span></h3>
           <ul class="items">
-            <li data-en="Tea">شاي</li>
-            <li data-en="Karak Tea">شاي كرك</li>
-            <li data-en="Cinnamon Tea">شاي بالقرفة</li>
-            <li data-en="Mint Tea">شاي بالنعنع</li>
-            <li data-en="Cardamom Tea">شاي بالهيل</li>
-            <li data-en="Honey Tea">شاي بالعسل</li>
-            <li data-en="Green Tea">شاي أخضر</li>
-            <li data-en="Herbal Blossom Tea">زهورات</li>
-            <li data-en="Lemon Balm">مليسة</li>
-            <li data-en="Hot Pomegranate">رمان ساخن</li>
-            <li data-en="Lemon &amp; Mint">ليمون ونعنع</li>
-            <li data-en="Turkish Coffee">قهوة تركية</li>
-            <li data-en="Turkish Coffee Double">قهوة تركية دبل</li>
-            <li data-en="Espresso">إسبريسو</li>
-            <li data-en="Lungo">لونغو</li>
-            <li data-en="Ristretto">ريستريتو</li>
-            <li data-en="Americano">أمريكانو</li>
-            <li data-en="Flat White">فلات وايت</li>
-            <li data-en="Spanish Latte">سبانيش لاتيه</li>
-            <li data-en="Hot Chocolate">هوت شوكلت</li>
-            <li data-en="Black Coffee">بلاك</li>
-            <li data-en="Mocha">موكا</li>
-            <li data-en="Cappuccino">كابتشينو</li>
-            <li data-en="Caramel Latte">كراميل لاتيه</li>
+            <li class="m-item" data-img="images/menu/tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Tea">شاي</span></li>
+            <li class="m-item" data-img="images/menu/karak-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Karak Tea">شاي كرك</span></li>
+            <li class="m-item" data-img="images/menu/cinnamon-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Cinnamon Tea">شاي بالقرفة</span></li>
+            <li class="m-item" data-img="images/menu/mint-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Mint Tea">شاي بالنعنع</span></li>
+            <li class="m-item" data-img="images/menu/cardamom-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Cardamom Tea">شاي بالهيل</span></li>
+            <li class="m-item" data-img="images/menu/honey-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Honey Tea">شاي بالعسل</span></li>
+            <li class="m-item" data-img="images/menu/green-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Green Tea">شاي أخضر</span></li>
+            <li class="m-item" data-img="images/menu/herbal-blossom-tea.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Herbal Blossom Tea">زهورات</span></li>
+            <li class="m-item" data-img="images/menu/lemon-balm.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Lemon Balm">مليسة</span></li>
+            <li class="m-item" data-img="images/menu/hot-pomegranate.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Hot Pomegranate">رمان ساخن</span></li>
+            <li class="m-item" data-img="images/menu/lemon-and-mint.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Lemon &amp; Mint">ليمون ونعنع</span></li>
+            <li class="m-item" data-img="images/menu/turkish-coffee.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Turkish Coffee">قهوة تركية</span></li>
+            <li class="m-item" data-img="images/menu/turkish-coffee-double.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Turkish Coffee Double">قهوة تركية دبل</span></li>
+            <li class="m-item" data-img="images/menu/espresso.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Espresso">إسبريسو</span></li>
+            <li class="m-item" data-img="images/menu/lungo.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Lungo">لونغو</span></li>
+            <li class="m-item" data-img="images/menu/ristretto.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Ristretto">ريستريتو</span></li>
+            <li class="m-item" data-img="images/menu/americano.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Americano">أمريكانو</span></li>
+            <li class="m-item" data-img="images/menu/flat-white.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Flat White">فلات وايت</span></li>
+            <li class="m-item" data-img="images/menu/spanish-latte.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Spanish Latte">سبانيش لاتيه</span></li>
+            <li class="m-item" data-img="images/menu/hot-chocolate.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Hot Chocolate">هوت شوكلت</span></li>
+            <li class="m-item" data-img="images/menu/black-coffee.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Black Coffee">بلاك</span></li>
+            <li class="m-item" data-img="images/menu/mocha.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Mocha">موكا</span></li>
+            <li class="m-item" data-img="images/menu/cappuccino.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Cappuccino">كابتشينو</span></li>
+            <li class="m-item" data-img="images/menu/caramel-latte.jpg"><span class="m-thumb"><svg><use href="#i-coffee"></use></svg></span><span class="m-name" data-en="Caramel Latte">كراميل لاتيه</span></li>
           </ul>
         </div>
         <div class="menu-card">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-ice"></use></svg></span> <span data-en="Cold Coffee">القهوة الباردة</span></h3>
           <ul class="items">
-            <li data-en="Iced Coffee">آيس كافيه</li>
-            <li data-en="Iced Mocha">آيس موكا</li>
-            <li data-en="White Mocha">وايت موكا</li>
-            <li data-en="Caramel Macchiato">كراميل مكياتو</li>
-            <li data-en="Frappuccino">فرابتشينو</li>
-            <li data-en="Iced Hazelnut">آيس هيزلنت</li>
-            <li data-en="Iced Caramel">آيس كراميل</li>
-            <li data-en="Iced Vanilla">آيس فانيليا</li>
-            <li data-en="Iced Caramel Vanilla">آيس كراميل فانيليا</li>
-            <li data-en="Mocha Frappé">فراب موكا</li>
-            <li data-en="White Mocha Frappé">فراب وايت موكا</li>
-            <li data-en="Caramel Frappé">فراب كراميل</li>
-            <li data-en="Oreo Frappé">فراب أوريو</li>
-            <li data-en="Strawberry Frappé">فراب ستروبيري</li>
-            <li data-en="Lotus Frappé">فراب لوتس</li>
+            <li class="m-item" data-img="images/menu/iced-coffee.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Iced Coffee">آيس كافيه</span></li>
+            <li class="m-item" data-img="images/menu/iced-mocha.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Iced Mocha">آيس موكا</span></li>
+            <li class="m-item" data-img="images/menu/white-mocha.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="White Mocha">وايت موكا</span></li>
+            <li class="m-item" data-img="images/menu/caramel-macchiato.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Caramel Macchiato">كراميل مكياتو</span></li>
+            <li class="m-item" data-img="images/menu/frappuccino.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Frappuccino">فرابتشينو</span></li>
+            <li class="m-item" data-img="images/menu/iced-hazelnut.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Iced Hazelnut">آيس هيزلنت</span></li>
+            <li class="m-item" data-img="images/menu/iced-caramel.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Iced Caramel">آيس كراميل</span></li>
+            <li class="m-item" data-img="images/menu/iced-vanilla.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Iced Vanilla">آيس فانيليا</span></li>
+            <li class="m-item" data-img="images/menu/iced-caramel-vanilla.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Iced Caramel Vanilla">آيس كراميل فانيليا</span></li>
+            <li class="m-item" data-img="images/menu/mocha-frappe.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Mocha Frappé">فراب موكا</span></li>
+            <li class="m-item" data-img="images/menu/white-mocha-frappe.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="White Mocha Frappé">فراب وايت موكا</span></li>
+            <li class="m-item" data-img="images/menu/caramel-frappe.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Caramel Frappé">فراب كراميل</span></li>
+            <li class="m-item" data-img="images/menu/oreo-frappe.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Oreo Frappé">فراب أوريو</span></li>
+            <li class="m-item" data-img="images/menu/strawberry-frappe.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Strawberry Frappé">فراب ستروبيري</span></li>
+            <li class="m-item" data-img="images/menu/lotus-frappe.jpg"><span class="m-thumb"><svg><use href="#i-ice"></use></svg></span><span class="m-name" data-en="Lotus Frappé">فراب لوتس</span></li>
           </ul>
         </div>
       </div>
@@ -447,18 +744,18 @@
         <div class="menu-card menu-card--wide">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-cocktail"></use></svg></span> <span data-en="Mojito &amp; Iced Tea">موهيتو وشاي مثلج</span></h3>
           <ul class="items items--3">
-            <li data-en="Hawaii Mojito">موهيتو هاواي</li>
-            <li data-en="Colada Mojito">موهيتو كولادا</li>
-            <li data-en="Watermelon Mojito">موهيتو بطيخ</li>
-            <li data-en="Grenadine Mojito">موهيتو جراندين</li>
-            <li data-en="Lemon &amp; Mint Mojito">موهيتو ليمون ونعنع</li>
-            <li data-en="Peach Mojito">موهيتو دراق</li>
-            <li data-en="Energy Mojito">موهيتو إنرجي</li>
-            <li data-en="Lemon Iced Tea">آيس تي ليمون</li>
-            <li data-en="Green Apple Iced Tea">آيس تي تفاح أخضر</li>
-            <li data-en="Peach Iced Tea">آيس تي دراق</li>
-            <li data-en="Berry Iced Tea">آيس تي توت</li>
-            <li data-en="Watermelon Iced Tea">آيس تي بطيخ</li>
+            <li class="m-item" data-img="images/menu/hawaii-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Hawaii Mojito">موهيتو هاواي</span></li>
+            <li class="m-item" data-img="images/menu/colada-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Colada Mojito">موهيتو كولادا</span></li>
+            <li class="m-item" data-img="images/menu/watermelon-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Watermelon Mojito">موهيتو بطيخ</span></li>
+            <li class="m-item" data-img="images/menu/grenadine-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Grenadine Mojito">موهيتو جراندين</span></li>
+            <li class="m-item" data-img="images/menu/lemon-and-mint-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Lemon &amp; Mint Mojito">موهيتو ليمون ونعنع</span></li>
+            <li class="m-item" data-img="images/menu/peach-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Peach Mojito">موهيتو دراق</span></li>
+            <li class="m-item" data-img="images/menu/energy-mojito.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Energy Mojito">موهيتو إنرجي</span></li>
+            <li class="m-item" data-img="images/menu/lemon-iced-tea.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Lemon Iced Tea">آيس تي ليمون</span></li>
+            <li class="m-item" data-img="images/menu/green-apple-iced-tea.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Green Apple Iced Tea">آيس تي تفاح أخضر</span></li>
+            <li class="m-item" data-img="images/menu/peach-iced-tea.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Peach Iced Tea">آيس تي دراق</span></li>
+            <li class="m-item" data-img="images/menu/berry-iced-tea.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Berry Iced Tea">آيس تي توت</span></li>
+            <li class="m-item" data-img="images/menu/watermelon-iced-tea.jpg"><span class="m-thumb"><svg><use href="#i-cocktail"></use></svg></span><span class="m-name" data-en="Watermelon Iced Tea">آيس تي بطيخ</span></li>
           </ul>
         </div>
       </div>
@@ -468,15 +765,15 @@
         <div class="menu-card menu-card--wide">
           <h3 class="menu-card__title"><span class="dot"><svg><use href="#i-dessert"></use></svg></span> <span data-en="Crêpes, Waffles &amp; Pancakes">كريب، وافل، وبان كيك</span></h3>
           <ul class="items items--3">
-            <li data-en="Crêpe Roll">كريب رول</li>
-            <li data-en="Crêpe Sushi">كريب سوشي</li>
-            <li data-en="Crêpe Fettuccine">كريب فوتشيني</li>
-            <li data-en="Fruit Crêpe">كريب فواكه</li>
-            <li data-en="Ice Cream Crêpe">كريب آيس كريم</li>
-            <li data-en="Chocolate Waffle">وافل شوكولا</li>
-            <li data-en="Fruit Waffle">وافل فواكه</li>
-            <li data-en="Chocolate Pancake">بان كيك شوكولا</li>
-            <li data-en="Fruit Pancake">بان كيك فواكه</li>
+            <li class="m-item" data-img="images/menu/crepe-roll.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Crêpe Roll">كريب رول</span></li>
+            <li class="m-item" data-img="images/menu/crepe-sushi.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Crêpe Sushi">كريب سوشي</span></li>
+            <li class="m-item" data-img="images/menu/crepe-fettuccine.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Crêpe Fettuccine">كريب فوتشيني</span></li>
+            <li class="m-item" data-img="images/menu/fruit-crepe.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Fruit Crêpe">كريب فواكه</span></li>
+            <li class="m-item" data-img="images/menu/ice-cream-crepe.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Ice Cream Crêpe">كريب آيس كريم</span></li>
+            <li class="m-item" data-img="images/menu/chocolate-waffle.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Chocolate Waffle">وافل شوكولا</span></li>
+            <li class="m-item" data-img="images/menu/fruit-waffle.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Fruit Waffle">وافل فواكه</span></li>
+            <li class="m-item" data-img="images/menu/chocolate-pancake.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Chocolate Pancake">بان كيك شوكولا</span></li>
+            <li class="m-item" data-img="images/menu/fruit-pancake.jpg"><span class="m-thumb"><svg><use href="#i-dessert"></use></svg></span><span class="m-name" data-en="Fruit Pancake">بان كيك فواكه</span></li>
           </ul>
         </div>
       </div>
@@ -489,29 +786,35 @@
   </div>
 </section>
 
-<!-- ═══════════ المعرض ═══════════ -->
-<section class="section section--stone" id="gallery">
+<!-- ══════════════════════════════════════════════
+     حديقة الطيور / The Bird Garden
+     ══════════════════════════════════════════════ -->
+<section class="section section--stone" id="birds">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="kicker kicker--light" data-en="A Look Around">جولة بالصور</p>
-      <h2 class="h2 h2--light" data-en="Inside Trajana">من داخل تراجانا</h2>
+      <p class="kicker kicker--light" data-en="Our Venues · The Bird Garden">أقسامنا · حديقة الطيور</p>
+      <h2 class="h2 h2--light" data-en="Colour, Sound and a Short Walk">لونٌ وصوتٌ وجولة قصيرة</h2>
       <span class="ornament"><i></i>◆<i></i></span>
+      <p class="sec-head__note" data-en="Macaws, peacocks, flamingos and other species in a purpose-built habitat — an enjoyable, educational walk for grown-ups as much as for children.">
+        ببغاوات المكاو، والطاووس، والفلامنغو، وأنواع أخرى في بيئة مهيّأة —
+        جولة تعليمية ممتعة للكبار قبل الصغار.
+      </p>
     </header>
 
     <div class="gallery">
-      <figure class="g-item g-item--tall reveal">
+      <figure class="shot shot--tall reveal">
         <img src="images/peacock.jpg" alt="طاووس يفرد ريشه على غصن شجرة / A peacock perched on a branch" loading="lazy">
         <figcaption data-en="The Peacock · Star of the Garden">الطاووس · نجم الحديقة</figcaption>
       </figure>
-      <figure class="g-item reveal">
+      <figure class="shot reveal">
         <img src="images/birds-1.jpg" alt="مجموعة ببغاوات مكاو ملوّنة / A group of colourful macaw parrots" loading="lazy">
         <figcaption data-en="Macaw Parrots">ببغاوات المكاو</figcaption>
       </figure>
-      <figure class="g-item reveal">
+      <figure class="shot reveal">
         <img src="images/flamingo.jpg" alt="طيور فلامنغو حول بركة ماء وسط الخضرة / Flamingos around a pond" loading="lazy">
         <figcaption data-en="The Flamingo Pond">بركة الفلامنغو</figcaption>
       </figure>
-      <figure class="g-item g-item--wide reveal">
+      <figure class="shot shot--wide reveal">
         <img src="images/birds-2.jpg" alt="ببغاوات على جذع شجرة داخل الحديقة / Parrots on a tree trunk in the garden" loading="lazy">
         <figcaption data-en="Tropical Bird Corner">ركن الطيور الاستوائية</figcaption>
       </figure>
@@ -519,32 +822,75 @@
   </div>
 </section>
 
-<!-- ═══════════ بصرى ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     بصرى الشام والمعالم / Bosra & its landmarks
+     ══════════════════════════════════════════════ -->
 <section class="section section--basalt" id="heritage">
-  <div class="wrap heritage">
-    <div class="reveal">
+  <div class="wrap">
+    <header class="sec-head reveal">
       <p class="kicker kicker--light" data-en="The Place">المكان</p>
       <h2 class="h2 h2--light" data-en="Bosra al-Sham — a City of Basalt">بصرى الشام… مدينةٌ من بازلت</h2>
-      <p class="lead lead--light" data-en="Capital of the Roman province of Arabia and a caravan stop on the Levantine trade route. Bosra holds the most famous Roman theatre in the East — a black-stone amphitheatre that has welcomed audiences since the 2nd century AD — alongside the Al-Omari Mosque, Bosra Citadel and its old markets.">
-        عاصمة الولاية العربية في العهد الروماني، ومحطة قوافل على درب الحرير الشامي.
-        فيها المسرح الروماني الأشهر في الشرق — مدرّج من الحجر الأسود ما زال يحتضن الجمهور
-        منذ القرن الثاني الميلادي — إلى جانب الجامع العمري وقلعة بصرى وأسواقها القديمة.
+      <span class="ornament"><i></i>◆<i></i></span>
+      <p class="sec-head__note" data-en="Capital of the Roman province of Arabia and a caravan stop on the Levantine trade route — a UNESCO World Heritage site. Visit the ruins by day, and rest with us as the light begins to soften.">
+        عاصمة الولاية العربية في العهد الروماني، ومحطة قوافل على درب التجارة الشامي،
+        ومدينة مسجّلة على قائمة التراث العالمي. تزور الأثر نهاراً، وتستريح عندنا حين يميل الضوء.
       </p>
-      <p class="lead lead--light" data-en="We are part of that scene: visit the ruins by day, and rest with us as the light begins to soften.">
-        نحن هنا جزء من هذا المشهد: تزور الأثر نهاراً، وتستريح عندنا حين يميل الضوء.
-      </p>
+    </header>
+
+    <div class="landmark-grid">
+      <article class="landmark reveal">
+        <div class="landmark__art" data-img="images/bosra/theatre.jpg"><svg><use href="#lm-theatre"></use></svg></div>
+        <div class="landmark__txt">
+          <h3 data-en="The Roman Theatre">المسرح الروماني</h3>
+          <p data-en="The most famous Roman theatre in the East — a black basalt amphitheatre seating thousands, built in the 2nd century AD and still hosting audiences today.">
+            أشهر مسرح روماني في الشرق — مدرّج من البازلت الأسود يتّسع لآلاف المقاعد،
+            بُني في القرن الثاني الميلادي وما زال يحتضن الجمهور حتى اليوم.
+          </p>
+        </div>
+      </article>
+
+      <article class="landmark reveal">
+        <div class="landmark__art" data-img="images/bosra/mosque.jpg"><svg><use href="#lm-mosque"></use></svg></div>
+        <div class="landmark__txt">
+          <h3 data-en="Al-Omari Mosque">الجامع العمري</h3>
+          <p data-en="Among the oldest surviving mosques in Islam, recognisable by its square stone minaret and its rows of basalt arches.">
+            من أقدم المساجد القائمة في الإسلام، يُعرف بمئذنته المربّعة الحجرية
+            وصفوف أقواسه البازلتية.
+          </p>
+        </div>
+      </article>
+
+      <article class="landmark reveal">
+        <div class="landmark__art" data-img="images/bosra/street.jpg"><svg><use href="#lm-street"></use></svg></div>
+        <div class="landmark__txt">
+          <h3 data-en="The Colonnaded Street">الشارع المستقيم</h3>
+          <p data-en="The Roman colonnaded street that cuts through the city, lined with columns and capitals and closed by a monumental arch.">
+            شارع الأعمدة الروماني الذي يشقّ المدينة، تحفّه الأعمدة والتيجان
+            ويُغلقه قوسٌ تذكاري.
+          </p>
+        </div>
+      </article>
+
+      <article class="landmark reveal">
+        <div class="landmark__art" data-img="images/bosra/citadel.jpg"><svg><use href="#lm-citadel"></use></svg></div>
+        <div class="landmark__txt">
+          <h3 data-en="Bosra Citadel">قلعة بصرى</h3>
+          <p data-en="An Ayyubid fortress built around the theatre — the very wall that shielded it, and the reason it reached us almost intact.">
+            حصنٌ أيوبي بُني حول المسرح فحماه بجدرانه، ولهذا وصل إلينا شبه كامل.
+          </p>
+        </div>
+      </article>
     </div>
 
-    <ul class="landmarks">
-      <li class="reveal"><b data-en="The Roman Theatre">المسرح الروماني</b><span data-en="A basalt amphitheatre seating thousands">مدرّج بازلتي يتّسع لآلاف المقاعد</span></li>
-      <li class="reveal"><b data-en="Bosra Citadel">قلعة بصرى</b><span data-en="An Ayyubid fortress wrapped around the theatre">حصنٌ أيوبي يلتفّ حول المسرح</span></li>
-      <li class="reveal"><b data-en="Al-Omari Mosque">الجامع العمري</b><span data-en="Among the oldest surviving mosques in Islam">من أقدم المساجد القائمة في الإسلام</span></li>
-      <li class="reveal"><b data-en="The Colonnaded Street">الشارع المستقيم</b><span data-en="Nabataean and Roman columns and arches">أعمدة وأقواس نبطية ورومانية</span></li>
-    </ul>
+    <p class="art-note reveal" data-en="Illustrations by Trajana New. Replace them with your own photographs of the landmarks whenever you have them — see README.md.">
+      الرسوم من إنتاج تراجانا نيو. يمكن استبدالها بصور فوتوغرافية للمعالم متى توفّرت — التفاصيل في README.md.
+    </p>
   </div>
 </section>
 
-<!-- ═══════════ زورونا ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     زورونا / Visit Us
+     ══════════════════════════════════════════════ -->
 <section class="section section--sand" id="visit">
   <div class="wrap">
     <header class="sec-head reveal">
@@ -583,24 +929,32 @@
 
     <div class="cta-band reveal">
       <div>
-        <h3 data-en="Family Occasion or School Trip?">مناسبة عائلية أو رحلة مدرسية؟</h3>
-        <p data-en="We'll arrange the space and the menu to suit you — get in touch in advance to reserve the right area.">نجهّز لكم المكان والقائمة حسب الطلب — تواصلوا معنا مسبقاً لحجز القسم المناسب.</p>
+        <h3 data-en="Family Occasion, School Trip, or a Private Majlis?">مناسبة عائلية أو رحلة مدرسية أو قعدة خاصة؟</h3>
+        <p data-en="We'll arrange the space and the menu to suit you — the VIP hall books in full, and the majlis tents book individually. Get in touch in advance.">
+          نجهّز لكم المكان والقائمة حسب الطلب — صالة VIP تُحجز كاملة، والقعدات تُحجز
+          إفرادياً. تواصلوا معنا مسبقاً.
+        </p>
       </div>
       <a href="tel:0987120116" class="btn btn--gold" data-en="Contact Us">تواصل معنا</a>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ التذييل ═══════════ -->
+<!-- ══════════════════════════════════════════════
+     التذييل / Footer
+     ══════════════════════════════════════════════ -->
 <footer class="footer">
   <div class="wrap footer__inner">
     <img src="images/logo-banner.jpg" alt="شعار تراجانا نيو — منتزه ومطعم وحديقة طيور / Trajana New logo" class="footer__logo" loading="lazy">
     <p class="footer__tag">TRAJANA NEW · Where History Meets Nature</p>
     <nav class="footer__links">
-      <a href="#about"   data-en="About">عن المكان</a>
-      <a href="#menu"    data-en="Menu">القائمة</a>
-      <a href="#gallery" data-en="Gallery">الصور</a>
-      <a href="#visit"   data-en="Visit Us">زورونا</a>
+      <a href="#about"    data-en="About">عن المكان</a>
+      <a href="#park"     data-en="The Park">المنتزه</a>
+      <a href="#majlis"   data-en="Arabic Majlis">قعدة عربية</a>
+      <a href="#vip"      data-en="VIP Hall">صالة VIP</a>
+      <a href="#menu"     data-en="Menu">القائمة</a>
+      <a href="#birds"    data-en="Birds">حديقة الطيور</a>
+      <a href="#visit"    data-en="Visit Us">زورونا</a>
     </nav>
     <p class="footer__copy">© <span id="year">٢٠٢٦</span> <span data-en="Trajana New — Bosra al-Sham. All rights reserved.">تراجانا نيو — بصرى الشام. جميع الحقوق محفوظة.</span></p>
   </div>
@@ -608,6 +962,6 @@
 
 <a href="tel:0987120115" class="fab" aria-label="اتصل بنا / Call us"><svg><use href="#i-phone"></use></svg></a>
 
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

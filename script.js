@@ -10,6 +10,18 @@
   var langLabel = document.getElementById('langLabel');
   var swappable = document.querySelectorAll('[data-en]');
 
+  /* عنوان التبويب ووصف الصفحة بكل لغة */
+  var META = {
+    ar: {
+      title: 'تراجانا نيو | منتزه ومطعم وقعدات عربية وصالة VIP — بصرى الشام',
+      desc: 'تراجانا نيو في بصرى الشام: منتزه ومطعم وقعدات عربية وصالة VIP وحديقة طيور، حيث يلتقي التاريخ بالطبيعة.'
+    },
+    en: {
+      title: 'Trajana New | Park, Restaurant, Arabic Majlis & VIP Hall — Bosra al-Sham',
+      desc: 'Trajana New in Bosra al-Sham, Syria: a park, restaurant, Arabic majlis tents, VIP hall and bird garden — where history meets nature.'
+    }
+  };
+
   /* خزّن النص العربي الأصلي مرة واحدة قبل أي تبديل */
   Array.prototype.forEach.call(swappable, function (el) {
     el.setAttribute('data-ar', el.textContent.trim());
@@ -28,6 +40,11 @@
 
     if (langLabel) langLabel.textContent = en ? 'ع' : 'EN';
     if (langBtn) langBtn.setAttribute('aria-label', en ? 'التبديل إلى العربية' : 'Switch to English');
+
+    var meta = META[en ? 'en' : 'ar'];
+    document.title = meta.title;
+    var descTag = document.querySelector('meta[name="description"]');
+    if (descTag) descTag.setAttribute('content', meta.desc);
 
     setYear(en);
 
@@ -91,8 +108,50 @@
       Array.prototype.forEach.call(panels, function (p) {
         p.classList.toggle('is-active', p.dataset.cat === cat);
       });
+      /* حمّل صور التبويب الذي فُتح للتوّ */
+      loadPanelPhotos(document.querySelector('.panel.is-active'));
     });
   });
+
+  /* ═══════════════════════════════════════════════════════
+     صور الأصناف / Dish photos
+
+     كل صنف يحمل data-img يشير إلى ملف في images/menu/.
+     نحاول تحميله عند ظهور الصنف على الشاشة فقط:
+       • نجح  → تحلّ الصورة محلّ الأيقونة
+       • فشل  → تبقى الأيقونة، بلا صورة مكسورة وبلا رسالة خطأ
+     أضف صورك إلى images/menu/ بالاسم نفسه وستظهر تلقائياً.
+     ═══════════════════════════════════════════════════════ */
+  function loadPhoto(host) {
+    var src = host.getAttribute('data-img');
+    var slot = host.matches('.m-item') ? host.querySelector('.m-thumb') : host;
+    if (!src || !slot || host.dataset.imgTried) return;
+    host.dataset.imgTried = '1';
+
+    var probe = new Image();
+    probe.onload = function () {
+      var img = document.createElement('img');
+      img.src = src;
+      img.alt = '';
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      slot.textContent = '';
+      slot.appendChild(img);
+      host.classList.add('has-photo');
+    };
+    probe.src = src;
+  }
+
+  /* نحمّل أصناف التبويب المفتوح فقط — لا الـ 142 كلها.
+     لا نعتمد على IntersectionObserver حتى يعمل في كل الحالات. */
+  function loadPanelPhotos(panel) {
+    if (!panel) return;
+    Array.prototype.forEach.call(panel.querySelectorAll('.m-item[data-img]'), loadPhoto);
+  }
+
+  loadPanelPhotos(document.querySelector('.panel.is-active'));
+  Array.prototype.forEach.call(
+    document.querySelectorAll('.landmark__art[data-img]'), loadPhoto);
 
   /* ═══════ ظهور تدريجي عند التمرير ═══════ */
   var items = document.querySelectorAll('.reveal');

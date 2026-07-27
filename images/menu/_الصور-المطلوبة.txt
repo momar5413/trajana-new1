@@ -1,0 +1,158 @@
+﻿صور أصناف القائمة — تراجانا نيو
+MENU PHOTOS — TRAJANA NEW
+==============================================================
+
+ضع كل صورة في هذا المجلد بالاسم المذكور تماماً، بصيغة jpg.
+ستظهر الصورة في الموقع تلقائياً — لا حاجة لتعديل أي ملف.
+الصنف الذي لا صورة له تبقى أيقونته الكمّونية، والموقع لا يتعطّل.
+
+المقاس المفضّل: مربّع 400×400 بكسل، أقل من 80 كيلوبايت.
+
+استخدم صورك أنت — تصوير أطباقك الحقيقية أفضل تسويقياً،
+ويجنّبك مشاكل حقوق النشر مع الصور المأخوذة من الإنترنت.
+
+--------------------------------------------------------------
+اسم الملف المطلوب                          الصنف
+--------------------------------------------------------------
+margherita.jpg                             مارغريتا
+vegetable.jpg                              خضار
+four-cheese.jpg                            مكس أجبان
+pepperoni.jpg                              بيبروني
+bbq.jpg                                    باربكيو
+alfredo.jpg                                ألفريدو
+zinger.jpg                                 زنجر
+mexican.jpg                                مكسيكي
+cheese-stuffed-crust.jpg                   بيتزا أطراف جبنة
+zaatar.jpg                                 زعتر
+zaatar-and-cheese.jpg                      زعتر وجبنة
+white-cheese.jpg                           جبنة بيضاء
+muhammara.jpg                              محمرة
+muhammara-and-cheese.jpg                   محمرة وجبنة
+cheese-mix.jpg                             مكس أجبان
+crispy-meat.jpg                            مجرمشة لحمة
+meat-sfiha.jpg                             صفيحة لحمة
+beef-burger.jpg                            برجر لحم
+american-burger.jpg                        برجر أمريكان
+mushroom-burger.jpg                        برجر مشروم
+smoked-burger.jpg                          برجر سموكد
+spicy-burger.jpg                           برجر سبايسي
+deroots-burger.jpg                         برجر ديروتس
+kids-burger.jpg                            كيدز برجر
+chicken-burger.jpg                         برجر دجاج
+dynamite-burger.jpg                        برجر داينمت
+kids-meal.jpg                              وجبة أطفال
+fries-sandwich.jpg                         سندويش بطاطا
+chicken-sandwich.jpg                       سندويش دجاج
+beef-sandwich.jpg                          سندويش لحم
+strawberry.jpg                             فريز
+berry.jpg                                  توت
+berry-and-strawberry.jpg                   توت وفريز
+polo.jpg                                   بولو
+lemonade.jpg                               ليمون
+watermelon-polo.jpg                        بولو بطيخ
+orange.jpg                                 برتقال
+kiwi.jpg                                   كيوي
+pineapple.jpg                              أناناس
+mango.jpg                                  مانجو
+mixed-fruit-juice.jpg                      عصير فواكه مشكل
+pineapple-and-orange.jpg                   أناناس وبرتقال
+carrot.jpg                                 جزر
+apple.jpg                                  تفاح
+orange-smoothie.jpg                        سموذي برتقال
+lemon-smoothie.jpg                         سموذي ليمون
+melon-smoothie.jpg                         سموذي بطيخ أصفر
+watermelon-smoothie.jpg                    سموذي بطيخ أحمر
+coconut-smoothie.jpg                       سموذي كوكونات
+peach.jpg                                  دراق
+watermelon.jpg                             بطيخ
+strawberry-polo.jpg                        بولو فريز
+orange-and-lemon.jpg                       برتقال وليمون
+kiwi-and-pineapple.jpg                     كيوي وأناناس
+kiwi-polo.jpg                              بولو كيوي
+nutella-fruit-salad.jpg                    سلطة فواكه نوتيلا
+crunchy-fruit-salad.jpg                    سلطة فواكه كرانشي
+tropical-fruit-salad.jpg                   سلطة فواكه استوائي
+arabic-cream-and-mix-fruit-salad.jpg       سلطة فواكه قشطة عربية ومكس
+emperor-banana-and-milk.jpg                إمبراطور موز وحليب
+emperor-strawberry-and-milk.jpg            إمبراطور فريز وحليب
+emperor-chocolate.jpg                      إمبراطور شوكولا
+emperor-fruit.jpg                          إمبراطور فواكه
+layers.jpg                                 طبقات
+strawberry-banana-and-milk.jpg             فريز وموز وحليب
+strawberry-banana-and-nestle.jpg           فريز وموز ونستلة
+banana-and-chocolate.jpg                   موز وشوكولا
+mango-and-milk.jpg                         مانجو وحليب
+peach-and-milk.jpg                         دراق وحليب
+avocado.jpg                                أفوكادو
+banana-and-honey.jpg                       موز وعسل
+strawberry-milkshake.jpg                   ميلك شيك فريز
+vanilla-milkshake.jpg                      ميلك شيك حليب
+chocolate-milkshake.jpg                    ميلك شيك شوكولا
+oreo-milkshake.jpg                         ميلك شيك أوريو
+lotus-milkshake.jpg                        ميلك شيك لوتس
+mango-milkshake.jpg                        ميلك شيك مانجو
+snickers-milkshake.jpg                     ميلك شيك سنيكرز
+pina-colada.jpg                            بينا كولادا
+blue-pina-colada.jpg                       بلو بينا كولادا
+tea.jpg                                    شاي
+karak-tea.jpg                              شاي كرك
+cinnamon-tea.jpg                           شاي بالقرفة
+mint-tea.jpg                               شاي بالنعنع
+cardamom-tea.jpg                           شاي بالهيل
+honey-tea.jpg                              شاي بالعسل
+green-tea.jpg                              شاي أخضر
+herbal-blossom-tea.jpg                     زهورات
+lemon-balm.jpg                             مليسة
+hot-pomegranate.jpg                        رمان ساخن
+lemon-and-mint.jpg                         ليمون ونعنع
+turkish-coffee.jpg                         قهوة تركية
+turkish-coffee-double.jpg                  قهوة تركية دبل
+espresso.jpg                               إسبريسو
+lungo.jpg                                  لونغو
+ristretto.jpg                              ريستريتو
+americano.jpg                              أمريكانو
+flat-white.jpg                             فلات وايت
+spanish-latte.jpg                          سبانيش لاتيه
+hot-chocolate.jpg                          هوت شوكلت
+black-coffee.jpg                           بلاك
+mocha.jpg                                  موكا
+cappuccino.jpg                             كابتشينو
+caramel-latte.jpg                          كراميل لاتيه
+iced-coffee.jpg                            آيس كافيه
+iced-mocha.jpg                             آيس موكا
+white-mocha.jpg                            وايت موكا
+caramel-macchiato.jpg                      كراميل مكياتو
+frappuccino.jpg                            فرابتشينو
+iced-hazelnut.jpg                          آيس هيزلنت
+iced-caramel.jpg                           آيس كراميل
+iced-vanilla.jpg                           آيس فانيليا
+iced-caramel-vanilla.jpg                   آيس كراميل فانيليا
+mocha-frappe.jpg                           فراب موكا
+white-mocha-frappe.jpg                     فراب وايت موكا
+caramel-frappe.jpg                         فراب كراميل
+oreo-frappe.jpg                            فراب أوريو
+strawberry-frappe.jpg                      فراب ستروبيري
+lotus-frappe.jpg                           فراب لوتس
+hawaii-mojito.jpg                          موهيتو هاواي
+colada-mojito.jpg                          موهيتو كولادا
+watermelon-mojito.jpg                      موهيتو بطيخ
+grenadine-mojito.jpg                       موهيتو جراندين
+lemon-and-mint-mojito.jpg                  موهيتو ليمون ونعنع
+peach-mojito.jpg                           موهيتو دراق
+energy-mojito.jpg                          موهيتو إنرجي
+lemon-iced-tea.jpg                         آيس تي ليمون
+green-apple-iced-tea.jpg                   آيس تي تفاح أخضر
+peach-iced-tea.jpg                         آيس تي دراق
+berry-iced-tea.jpg                         آيس تي توت
+watermelon-iced-tea.jpg                    آيس تي بطيخ
+crepe-roll.jpg                             كريب رول
+crepe-sushi.jpg                            كريب سوشي
+crepe-fettuccine.jpg                       كريب فوتشيني
+fruit-crepe.jpg                            كريب فواكه
+ice-cream-crepe.jpg                        كريب آيس كريم
+chocolate-waffle.jpg                       وافل شوكولا
+fruit-waffle.jpg                           وافل فواكه
+chocolate-pancake.jpg                      بان كيك شوكولا
+fruit-pancake.jpg                          بان كيك فواكه
+--------------------------------------------------------------
+المجموع: 140 صورة
